@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>카페인 반감기 계산기 | 잔여 카페인·수면 시간 - 카페인시계</title>
+<title>카페인 반감기 계산기 | 잔여 카페인·수면 시간 - 카페인똑딱</title>
 <meta name="description" content="아메리카노·라떼·에너지드링크·녹차 섭취량과 시각을 넣으면 시간대별 잔여 카페인과 몸에서 빠지는 시각, 잘 자는 취침·기상 시간을 계산합니다.">
 <link rel="canonical" href="https://caffeine-clock-kr.vercel.app/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="author" content="카페인시계">
+<meta name="author" content="카페인똑딱">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="카페인시계">
+<meta property="og:site_name" content="카페인똑딱">
 <meta property="og:title" content="카페인 반감기 계산기 | 잔여 카페인·수면 시간">
 <meta property="og:description" content="지금 마신 커피가 몇 시까지 몸에 남는지, 언제 자면 잘 잘 수 있는지 계산합니다.">
 <meta property="og:url" content="https://caffeine-clock-kr.vercel.app/">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="카페인시계 · 반감기 계산기">
+<meta property="og:image" content="https://caffeine-clock-kr.vercel.app/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="카페인똑딱 - 카페인 반감기 계산기 대표 이미지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="카페인똑딱 · 반감기 계산기">
 <meta name="twitter:description" content="잔여 카페인 그래프와 90분 수면 사이클 기상 시간.">
+<meta name="twitter:image" content="https://caffeine-clock-kr.vercel.app/img/og.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon.svg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -28,7 +33,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "카페인시계 - 카페인 반감기·수면 계산기",
+  "name": "카페인똑딱 - 카페인 반감기·수면 계산기",
   "url": "https://caffeine-clock-kr.vercel.app/",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "All",
@@ -37,12 +42,60 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "몇 시 이후에는 커피를 마시지 않는 게 좋나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "잠드는 시각의 8~10시간 전이 일반적인 기준입니다. 밤 11시에 잔다면 오후 1~3시가 마지막 커피 시점입니다. 계산기에서 ‘50mg 이하 도달 시각’을 확인하면 내 반감기에 맞춰 정할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "디카페인 커피는 괜찮나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "디카페인도 한 잔에 5~15mg의 카페인이 남아 있습니다. 한두 잔은 문제가 적지만, 저녁에 여러 잔 마시면 수면에 영향을 줄 수 있습니다. 계산기의 디카페인 항목으로 합계를 확인해 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "카페인 반감기가 사람마다 다른 이유는요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "카페인을 분해하는 간 효소(CYP1A2)의 활성도가 유전적으로 다르기 때문입니다. 흡연은 분해를 빠르게 하고, 임신·피임약·간 질환은 느리게 합니다. 같은 커피를 마셔도 어떤 사람은 밤에 잠을 못 자고 어떤 사람은 아무렇지 않은 이유입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "잠들기 전에 마신 커피는 얼마나 방해하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "잠드는 시간이 평균 10~20분 늘고, 깊은 잠이 줄어듭니다. 주관적으로 ‘잘 잤다’고 느껴도 수면의 질은 떨어질 수 있습니다. 잔여량이 50mg을 넘는다면 다음 날까지 영향을 받을 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "90분 주기로 자면 정말 개운한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주기 끝, 즉 얕은 잠 단계에서 깨면 개운할 확률이 높습니다. 다만 수면 주기는 사람마다 80~100분으로 다르고, 알람을 계속 미루면 효과가 없습니다. 6시간과 7시간 30분을 모두 시도해 내 몸에 맞는 쪽을 찾아보세요."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header class="hdr">
   <div class="wrap hdr__in">
-    <a class="brand" href="/"><span class="brand__mark" aria-hidden="true">☕</span><span class="brand__name">카페인시계</span></a>
+    <a class="brand" href="/"><img class="brand__logo" src="/favicon.svg" width="31" height="31" alt="" aria-hidden="true"><span class="brand__name">카페인똑딱</span></a>
     <nav class="hdr__nav" aria-label="주요 메뉴">
       <a href="#calc">계산기</a>
       <a href="#guide">사용법</a>
@@ -53,15 +106,20 @@
 
 <main>
   <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Caffeine clock</p>
-      <h1>지금 마신 커피,<br>몇 시까지 남을까요?</h1>
-      <p class="lede">마신 양과 시각을 넣으면 시간대별 잔여 카페인과 수면에 영향이 없어지는 시각을 계산합니다. 90분 수면 주기에 맞춘 기상 시간도 함께 확인하세요.</p>
-      <ul class="hero__tags">
-        <li>반감기 5시간 기준</li>
-        <li>잔여량 그래프</li>
-        <li>수면 사이클</li>
-      </ul>
+    <div class="wrap hero__in">
+      <div class="hero__txt">
+        <p class="eyebrow">카페인똑딱 · Tik Tok</p>
+        <h1>지금 마신 커피,<br>몇 시까지 남을까요?</h1>
+        <p class="lede">마신 양과 시각을 넣으면 시간대별 잔여 카페인과 수면에 영향이 없어지는 시각을 계산합니다. 90분 수면 주기에 맞춘 기상 시간도 함께 확인하세요. 결과는 초록색 <strong>오늘의 처방전</strong>으로 정리됩니다.</p>
+        <ul class="hero__tags">
+          <li>반감기 5시간 기준</li>
+          <li>잔여량 그래프</li>
+          <li>수면 사이클</li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <img src="/img/hero.webp" width="794" height="794" alt="몸통에 시계가 달린 갈색 커피잔 캐릭터를 그린 3D 클레이 일러스트" fetchpriority="high" decoding="async">
+      </div>
     </div>
   </section>
 
@@ -118,13 +176,28 @@
       </form>
     </div>
 
-    <div class="result" id="result" aria-live="polite">
-      <div class="result__head">
-        <h2 class="result__title" id="resTitle">지금 남은 카페인</h2>
-        <span class="pill pill--brand" id="resPill">0 mg</span>
+    <div class="rx" id="result" aria-live="polite">
+      <div class="rx__paper">
+        <div class="rx__in">
+          <div class="rx__top">
+            <span class="rx__seal"><span class="rx__cross" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4.5v15M4.5 12h15" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/></svg></span>오늘의 처방전</span>
+            <span class="pill pill--rx" id="resPill">0 mg</span>
+          </div>
+          <p class="rx__meta"><span>카페인똑딱 수면클리닉</span><span id="resMeta">잔여 카페인</span></p>
+          <h2 class="rx__title" id="resTitle">지금 남은 카페인</h2>
+          <div class="rx__body" id="resBody"></div>
+        </div>
+        <div class="rx__cut"><span><i>✂</i>절취선</span></div>
+        <div class="rx__do">
+          <h3>이렇게 하세요</h3>
+          <ul id="resDo"></ul>
+          <p class="rx__note" id="resNote"></p>
+        </div>
+        <div class="rx__foot">
+          <div class="rx__fine" id="resFoot"></div>
+          <div class="rx__stamp" aria-hidden="true"><span><b>카페인똑딱</b>처방</span></div>
+        </div>
       </div>
-      <div class="result__body" id="resBody"></div>
-      <div class="result__foot" id="resFoot"></div>
     </div>
 
     <div class="ad-slot" data-slot="result"></div>
@@ -135,18 +208,24 @@
       <h2>사용법</h2>
       <p>세 단계면 충분합니다.</p>
     </div>
-    <ol class="steps">
+    <ol class="steps3">
       <li>
+        <div class="steps3__art"><img src="/img/step1.webp" width="480" height="480" alt="커피잔과 초승달 모양 쿠키를 그린 3D 클레이 일러스트" loading="lazy" decoding="async"></div>
+        <span class="steps3__k">1단계 · 입력</span>
         <h3>마신 음료를 누릅니다</h3>
         <p>아메리카노 한 잔은 보통 2샷으로 약 150mg입니다. 같은 음료를 두 번 마셨다면 두 번 눌러 주세요.</p>
       </li>
       <li>
-        <h3>마신 시각과 잠들 시각을 넣습니다</h3>
-        <p>지금 시간을 기준으로 남은 카페인을 계산합니다. 밤에 마신 커피라면 마신 시각을 바꿔 다음 날까지 확인해 보세요.</p>
+        <div class="steps3__art"><img src="/img/step2.webp" width="480" height="480" alt="내려가는 막대 그래프가 그려진 크림색 카드와 시계를 그린 3D 클레이 일러스트" loading="lazy" decoding="async"></div>
+        <span class="steps3__k">2단계 · 결과 확인</span>
+        <h3>잔여 카페인과 시각을 확인합니다</h3>
+        <p>지금 시간을 기준으로 남은 카페인을 계산합니다. 잔여량이 50mg 아래로 떨어지는 시각과, 90분 주기에 맞춘 기상 후보 시각을 함께 보여 줍니다.</p>
       </li>
       <li>
-        <h3>수면 적정 시각을 확인합니다</h3>
-        <p>잔여량이 50mg 아래로 떨어지는 시각과, 90분 주기에 맞춘 기상 후보 시각을 함께 보여 줍니다.</p>
+        <div class="steps3__art"><img src="/img/step3.webp" width="480" height="480" alt="초승달과 나란히 선 크림색 자명종을 그린 3D 클레이 일러스트" loading="lazy" decoding="async"></div>
+        <span class="steps3__k">3단계 · 실천</span>
+        <h3>마지막 커피 시각을 정합니다</h3>
+        <p>처방전에 나온 &lsquo;수면 영향 기준 시각&rsquo;을 넘기지 않도록 다음 커피 시간을 미리 정해 두면 잠드는 시간이 짧아집니다.</p>
       </li>
     </ol>
 
@@ -155,13 +234,13 @@
     <div class="prose mt-24">
       <h2>카페인 반감기란</h2>
       <p>카페인의 반감기는 혈중 농도가 절반으로 줄어드는 데 걸리는 시간입니다. 성인 평균은 약 5시간이지만 3시간에서 9시간까지 개인차가 큽니다. 반감기가 5시간이라면 아메리카노 150mg은 5시간 뒤 75mg, 10시간 뒤 37mg, 15시간 뒤 18mg으로 줄어듭니다.</p>
-      <p>중요한 건 <strong>완전히 사라지는 시각이 생각보다 늦다</strong>는 점입니다. 잔여량이 10mg 아래로 떨어지려면 반감기 5시간 기준 약 20시간이 걸립니다. 오후 3시에 마신 커피가 다음 날 오전까지 몸에 남아 있는 셈입니다.</p>
+      <p>중요한 건 <strong>완전히 사라지는 시각이 생각보다 늦다</strong>는 점입니다. 잔여량이 <u>10mg 아래</u>로 떨어지려면 반감기 5시간 기준 <u>약 20시간</u>이 걸립니다. 오후 3시에 마신 커피가 다음 날 오전까지 몸에 남아 있는 셈입니다.</p>
 
       <h3>수면에 영향을 주는 농도</h3>
-      <p>카페인은 아데노신 수용체를 막아 졸음을 늦춥니다. 잠들기 직전 혈중 카페인이 50mg 이상이면 잠드는 시간이 늘고 깊은 잠(서파수면)이 줄어든다고 알려져 있습니다. 그래서 계산기에서는 50mg을 &lsquo;수면 영향 기준&rsquo;으로 사용합니다. 25mg까지 떨어지면 거의 영향이 없는 수준입니다.</p>
+      <p>카페인은 아데노신 수용체를 막아 졸음을 늦춥니다. 잠들기 직전 혈중 카페인이 <u>50mg 이상</u>이면 잠드는 시간이 늘고 깊은 잠(서파수면)이 줄어든다고 알려져 있습니다. 그래서 계산기에서는 50mg을 &lsquo;수면 영향 기준&rsquo;으로 사용합니다. 25mg까지 떨어지면 거의 영향이 없는 수준입니다.</p>
 
       <h2>하루 카페인 권장량</h2>
-      <p>건강한 성인의 하루 카페인 섭취 권장 상한은 400mg입니다. 아메리카노 2~3잔 정도입니다. 임신 중에는 200mg, 청소년은 체중 1kg당 2.5mg 이하로 낮추는 것이 권장됩니다. 카페인은 커피 외에도 에너지드링크, 녹차, 콜라, 초콜릿, 일부 두통약에 들어 있어 합계로 계산해야 합니다.</p>
+      <p>건강한 성인의 하루 카페인 섭취 권장 상한은 <u>400mg</u>입니다. 아메리카노 2~3잔 정도입니다. 임신 중에는 <u>200mg</u>, 청소년은 <u>체중 1kg당 2.5mg 이하</u>로 낮추는 것이 권장됩니다. 카페인은 커피 외에도 에너지드링크, 녹차, 콜라, 초콜릿, 일부 두통약에 들어 있어 합계로 계산해야 합니다.</p>
       <p>카페인을 갑자기 끊으면 두통·피로·집중력 저하가 2~9일 이어질 수 있습니다. 줄일 때는 하루 1잔씩 천천히 줄이는 편이 편합니다.</p>
 
       <h2>90분 수면 주기와 기상 시간</h2>
@@ -180,7 +259,7 @@
     <div class="faq">
       <details open>
         <summary>몇 시 이후에는 커피를 마시지 않는 게 좋나요?</summary>
-        <div class="faq__a"><p>잠드는 시각의 8~10시간 전이 일반적인 기준입니다. 밤 11시에 잔다면 오후 1~3시가 마지막 커피 시점입니다. 계산기에서 &lsquo;50mg 이하 도달 시각&rsquo;을 확인하면 내 반감기에 맞춰 정할 수 있습니다.</p></div>
+        <div class="faq__a"><p>잠드는 시각의 <u>8~10시간 전</u>이 일반적인 기준입니다. 밤 11시에 잔다면 오후 1~3시가 마지막 커피 시점입니다. 계산기에서 &lsquo;50mg 이하 도달 시각&rsquo;을 확인하면 내 반감기에 맞춰 정할 수 있습니다.</p></div>
       </details>
       <details>
         <summary>디카페인 커피는 괜찮나요?</summary>
@@ -206,11 +285,11 @@
         <p>같이 쓰면 좋은 무료 계산기 6종</p>
       </div>
       <div class="related__grid">
-        <a class="related__item" href="https://skin-cycle-calc.vercel.app/"><span class="related__emoji">💉</span><span class="related__txt"><b>시술사이클</b><span>피부과 시술 리터치 주기</span></span><span class="related__arrow">→</span></a>
-        <a class="related__item" href="https://pet-care-calc.vercel.app/"><span class="related__emoji">🐾</span><span class="related__txt"><b>멍냥칼로리</b><span>사료량·위험음식 계산</span></span><span class="related__arrow">→</span></a>
-        <a class="related__item" href="https://supplement-timer.vercel.app/"><span class="related__emoji">💊</span><span class="related__txt"><b>영양제타임</b><span>상극 조합·복용 시간표</span></span><span class="related__arrow">→</span></a>
-        <a class="related__item" href="https://rent-converter.vercel.app/"><span class="related__emoji">🏠</span><span class="related__txt"><b>전월세계산</b><span>전환율·보증금 손익분기</span></span><span class="related__arrow">→</span></a>
-        <a class="related__item" href="https://travel-duty-calc.vercel.app/"><span class="related__emoji">✈️</span><span class="related__txt"><b>여행면세</b><span>면세 한도·수하물 규정</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://skin-cycle-calc.vercel.app/"><span class="related__emoji">💉</span><span class="related__txt"><b>스킨콕</b><span>피부과 시술 리터치 주기</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://pet-care-calc.vercel.app/"><span class="related__emoji">🐾</span><span class="related__txt"><b>멍냥밥상</b><span>사료량·위험음식 계산</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://supplement-timer.vercel.app/"><span class="related__emoji">💊</span><span class="related__txt"><b>알약톡</b><span>상극 조합·복용 시간표</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://rent-converter.vercel.app/"><span class="related__emoji">🏠</span><span class="related__txt"><b>집콕계산</b><span>전환율·보증금 손익분기</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://travel-duty-calc.vercel.app/"><span class="related__emoji">✈️</span><span class="related__txt"><b>캐리어쏙</b><span>면세 한도·수하물 규정</span></span><span class="related__arrow">→</span></a>
       </div>
     </div>
   </section>
@@ -219,7 +298,7 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot__top">
-      <span class="foot__brand"><span class="brand__mark" aria-hidden="true">☕</span>카페인시계</span>
+      <span class="foot__brand"><img class="brand__logo" src="/favicon.svg" width="31" height="31" alt="" aria-hidden="true">카페인똑딱</span>
       <nav class="foot__links" aria-label="사이트 정보">
         <a href="/">홈</a>
         <a href="/about.html">사이트 소개</a>
@@ -229,8 +308,8 @@
       </nav>
     </div>
     <div class="foot__note">
-      <p>카페인시계의 계산 결과는 평균적인 반감기를 적용한 <strong>참고용 정보</strong>이며, 의학적 진단이 아닙니다. 카페인에 민감하거나 심장·수면 질환이 있다면 의사와 상담하세요.</p>
-      <p>© 2026 카페인시계. 문의: image4362@gmail.com</p>
+      <p>카페인똑딱의 계산 결과는 평균적인 반감기를 적용한 <strong>참고용 정보</strong>이며, 의학적 진단이 아닙니다. 카페인에 민감하거나 심장·수면 질환이 있다면 의사와 상담하세요.</p>
+      <p>© 2026 카페인똑딱. 문의: image4362@gmail.com</p>
     </div>
   </div>
 </footer>

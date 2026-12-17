@@ -20,6 +20,10 @@
     var h = Math.floor(m / 60), mm = m % 60;
     return (h < 12 ? "오전 " : "오후 ") + (h % 12 === 0 ? 12 : h % 12) + ":" + String(mm).padStart(2, "0");
   }
+  function todayLabel() {
+    var d = new Date();
+    return d.getFullYear() + ". " + (d.getMonth() + 1) + ". " + d.getDate() + ".";
+  }
   function chipList() { return $$("#drinkChips .chip"); }
   function total() {
     return chipList().reduce(function (s, b) {
@@ -53,7 +57,7 @@
     if (elapsedH < 0) elapsedH += 24; // 어제 마신 것으로 간주
     var left = remaining(amount, elapsedH, state.half);
 
-    $("#resPill").className = "pill pill--brand";
+    $("#resPill").className = left > 50 ? "pill pill--rx-warn" : "pill pill--rx";
     $("#resPill").textContent = Math.round(left) + " mg";
 
     // 구간별 잔여량 (마신 후 0~12시간)
@@ -91,6 +95,7 @@
     else advise = "지금 잠들면 잠드는 시간이 길어지고 깊은 잠이 줄 수 있습니다. " + ampm(t50.t) + " 이후가 좋습니다.";
 
     $("#resTitle").textContent = "지금 남은 카페인";
+    $("#resMeta").textContent = "발행 " + todayLabel() + " · " + c + "잔 · " + amount + "mg";
     $("#resBody").innerHTML =
       '<div class="result__big">' + Math.round(left) + "<small>mg</small></div>" +
       '<p class="result__sub">' + advise + "</p>" +
@@ -101,18 +106,31 @@
         '<li><span class="k">25mg 이하 도달</span><span class="v">' + (t25.h ? ampm(t25.t) : "이미 낮음") + (t25.h ? " <em>+" + Math.round(t25.h) + "시간</em>" : "") + "</span></li>" +
       "</ul>" +
       chart +
-      '<div class="divider" style="margin:20px 0 12px"></div>' +
-      '<h3 style="font-size:14px;font-weight:750;margin:0 0 8px;color:var(--ink)">90분 수면 주기 · 기상 후보</h3>' +
+      '<div class="divider" style="margin:20px 0 10px"></div>' +
+      '<h3 style="font-size:13px;font-weight:850;margin:0 0 6px;color:#15803D">90분 수면 주기 · 기상 후보</h3>' +
       '<ul class="rows">' +
         cycles.map(function (cy) {
           return '<li><span class="rows__label"><i>' + cy.n + "</i>" + cy.n * 90 / 60 + "시간 수면</span>" +
             '<span class="rows__value">' + ampm(cy.wake) + "<em>" + minToHHMM(cy.wake) + "</em></span></li>";
         }).join("") +
-      "</ul>" +
-      '<div class="box">잠드는 데 걸리는 15분을 더해 계산했습니다. 반감기가 ' + state.half + "시간일 때, 마신 뒤 " +
-      (amount ? Math.round(t50.h) : 0) + "시간이 지나야 50mg 아래로 내려갑니다.</div>";
+      "</ul>";
+
+    var doItems = [];
+    if (left > 50) {
+      doItems.push("<li>지금은 <b>" + Math.round(left) + "mg</b> — 잠들기 전 <em>" + ampm(t50.t) + "</em>까지 기다리세요</li>");
+    } else {
+      doItems.push("<li>지금 <b>" + Math.round(left) + "mg</b> — 수면에 거의 영향이 없는 수준입니다</li>");
+    }
+    doItems.push("<li>오늘 총 <b>" + amount + "mg</b>, 하루 권장 400mg의 <em>" + Math.round((amount / 400) * 100) + "%</em></li>");
+    doItems.push("<li>기상은 5주기 <em>" + minToHHMM(cycles[1].wake) + "</em>로 알람을 맞춰 보세요</li>");
+    doItems.push("<li>내일 마지막 커피는 <b>" + ampm(bedMin - 10 * 60) + "</b> 전으로 정해 두세요</li>");
+    $("#resDo").innerHTML = doItems.join("");
+
+    $("#resNote").innerHTML = "<b>계산 기준</b> — 잠드는 데 걸리는 15분을 더해 기상 후보를 계산했습니다. 반감기가 " + state.half +
+      "시간일 때, 마신 뒤 " + (amount ? Math.round(t50.h) : 0) + "시간이 지나야 50mg 아래로 내려갑니다.";
 
     $("#resFoot").innerHTML = "마신 시각 " + $("#drinkTime").value + " · 반감기 " + state.half + "시간 · 평균 성인 기준<br>카페인 대사는 유전·복용약·임신·흡연에 따라 크게 달라집니다. 참고용으로만 사용하세요.";
+
   }
 
   function init() {
