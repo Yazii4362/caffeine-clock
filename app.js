@@ -117,12 +117,12 @@
 
     var doItems = [];
     if (left > 50) {
-      doItems.push("<li>지금은 <b>" + Math.round(left) + "mg</b> — 잠들기 전 <em>" + ampm(t50.t) + "</em>까지 기다리세요</li>");
+      doItems.push("<li>지금 <b>" + Math.round(left) + "mg</b> — <em>" + ampm(t50.t) + "</em> 이후에 자면 수면 영향이 적어요</li>");
     } else {
       doItems.push("<li>지금 <b>" + Math.round(left) + "mg</b> — 수면에 거의 영향이 없는 수준입니다</li>");
     }
     doItems.push("<li>오늘 총 <b>" + amount + "mg</b>, 하루 권장 400mg의 <em>" + Math.round((amount / 400) * 100) + "%</em></li>");
-    doItems.push("<li>기상은 5주기 <em>" + minToHHMM(cycles[1].wake) + "</em>로 알람을 맞춰 보세요</li>");
+    doItems.push("<li>기상은 5주기, <em>" + ampm(cycles[1].wake) + "</em>에 맞춰 보세요</li>");
     doItems.push("<li>내일 마지막 커피는 <b>" + ampm(bedMin - 10 * 60) + "</b> 전으로 정해 두세요</li>");
     $("#resDo").innerHTML = doItems.join("");
 
