@@ -4,4 +4,4 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://caffeine-clock.vercel.app/sitemap.xml
+Sitemap: https://caffeine-clock-kr.vercel.app/sitemap.xml
