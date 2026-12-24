@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>숙면을 위한 마지막 커피 시간 계산법 | 카페인똑딱</title>
+<meta name="description" content="숙면을 위해 마지막 커피는 몇 시까지 마셔야 할까요. 잔여량 50mg 기준 거꾸로 계산하는 공식, 취침 시각별 마지막 커피 시간표, 카페인 양별 필요 시간, 90분 수면 주기 활용법을 정리했습니다.">
+<link rel="canonical" href="https://caffeine-clock-kr.vercel.app/guides/last-coffee-time.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="카페인똑딱">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="카페인똑딱">
+<meta property="og:title" content="숙면을 위한 마지막 커피 시간 계산법 | 카페인똑딱">
+<meta property="og:description" content="숙면을 위해 마지막 커피는 몇 시까지 마셔야 할까요. 잔여량 50mg 기준 거꾸로 계산하는 공식, 취침 시각별 마지막 커피 시간표, 카페인 양별 필요 시간, 90분 수면 주기 활용법을 정리했습니다.">
+<meta property="og:url" content="https://caffeine-clock-kr.vercel.app/guides/last-coffee-time.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="숙면을 위한 마지막 커피 시간 계산법 | 카페인똑딱">
+<meta name="twitter:description" content="숙면을 위해 마지막 커피는 몇 시까지 마셔야 할까요. 잔여량 50mg 기준 거꾸로 계산하는 공식, 취침 시각별 마지막 커피 시간표, 카페인 양별 필요 시간, 90분 수면 주기 활용법을 정리했습니다.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/styles.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3376087818534224" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CRNBPR64X7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CRNBPR64X7');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "카페인똑딱",
+      "item": "https://caffeine-clock-kr.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "가이드",
+      "item": "https://caffeine-clock-kr.vercel.app/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "숙면을 위한 마지막 커피 시간 계산 — 오늘은 몇 시까지?",
+      "item": "https://caffeine-clock-kr.vercel.app/guides/last-coffee-time.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "밤 11시에 자려면 커피는 몇 시까지 마셔야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "150mg(아메리카노 톨) 기준으로 오후 3시까지가 50mg 아래로 떨어지는 시간이에요. 200mg이면 오후 1시, 예민한 편이면 더 앞당기세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "마지막 커피 시간은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "취침 시각에서 5 × log₂(섭취량 ÷ 50)시간을 빼요. 예: 150mg이면 약 8시간 전, 100mg이면 약 5시간 전입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "카페인에 예민한 편인데 기준을 바꿔야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "반감기가 7시간 이상인 경우가 있어요. 50mg 대신 25mg 기준으로 계산하면 150mg 기준 약 13시간 전에 마셔야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "녹차나 초콜릿도 마지막 시간에 포함되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 녹차 1잔(20~40mg), 다크초콜릿 30g(20~25mg)도 합계에 들어가요. 오후 늦게 먹는 간식도 함께 계산하세요."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="/"><img class="brand__logo" src="/favicon.svg" width="31" height="31" alt="" aria-hidden="true"><span class="brand__name">카페인똑딱</span></a>
+    <nav class="hdr__nav" aria-label="주요 메뉴">
+      <a href="/#calc">계산기</a>
+      <a href="/#guides">가이드</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap page">
+  <nav class="crumb" aria-label="현재 위치"><a href="/">카페인똑딱 홈</a><span aria-hidden="true">›</span><a href="/#guides">가이드</a><span aria-hidden="true">›</span><span>숙면을 위한 마지막 커피 시간</span></nav>
+  <h1>숙면을 위한 마지막 커피 시간 계산 — 오늘은 몇 시까지?</h1>
+  <p class="page__meta">카페인똑딱 가이드 · 최종 업데이트 2026-12-25</p>
+  <div class="policy">
+    <p class="guide-lead">&lsquo;오늘 커피를 몇 시까지 마셔야 밤에 잘 잘까?&rsquo;는 <strong>취침 시각과 카페인 양</strong>으로 거꾸로 계산할 수 있어요. 잠들기 직전 남은 카페인이 50mg 아래가 되는 시각을 기준으로 잡아요.</p>
+<h2>거꾸로 계산하는 공식</h2>
+<p>잔여량 = 섭취량 × 0.5<sup>(경과시간 ÷ 5)</sup>이에요. 마지막 커피 시간을 구하려면 <strong>취침 시각 − 5 × log₂(섭취량 ÷ 50)</strong>로 계산해요(반감기 5시간 기준). 예를 들어 150mg을 마셨다면 50mg 아래가 되는 데 약 <u>8시간</u>이 걸려요.</p>
+<table>
+  <thead><tr><th>카페인 양</th><th>50mg 아래가 되는 시간</th><th>25mg 아래가 되는 시간</th></tr></thead>
+  <tbody>
+    <tr><td>100mg(에스프레소 1.5샷)</td><td>약 5시간</td><td>약 10시간</td></tr>
+    <tr><td>150mg(아메리카노 톨)</td><td>약 8시간</td><td>약 13시간</td></tr>
+    <tr><td>200mg(콜드브루 톨)</td><td>약 10시간</td><td>약 15시간</td></tr>
+    <tr><td>300mg(아메리카노 벤티)</td><td>약 13시간</td><td>약 18시간</td></tr>
+  </tbody>
+</table>
+
+<h2>취침 시각별 마지막 커피 시간</h2>
+<table>
+  <thead><tr><th>취침 시각</th><th>150mg 기준(50mg 이하)</th><th>200mg 기준(50mg 이하)</th></tr></thead>
+  <tbody>
+    <tr><td>22:00</td><td>14:00</td><td>12:00</td></tr>
+    <tr><td>23:00</td><td>15:00</td><td>13:00</td></tr>
+    <tr><td>24:00</td><td>16:00</td><td>14:00</td></tr>
+    <tr><td>01:00</td><td>17:00</td><td>15:00</td></tr>
+  </tbody>
+</table>
+<p class="small">반감기 5시간, 잠들기 직전 50mg 기준이에요. 카페인에 예민하면 7~9시간으로 넉넉히 잡으세요.</p>
+
+<h2>예민한 사람은 기준을 더 보수적으로</h2>
+<p>반감기가 7시간인 사람이 150mg을 마시면 50mg 아래까지 약 11시간이 걸려요. 취침이 23시라면 마지막 커피는 <u>12시 이전</u>이 돼요. 잠들기 어렵거나 자다가 자주 깨어나는 편이라면 &lsquo;50mg&rsquo;이 아니라 &lsquo;25mg&rsquo; 기준으로 계산해 보세요(150mg 기준 약 13시간).</p>
+
+<h2>90분 수면 주기와 함께 쓰기</h2>
+<p>사람의 수면은 약 90분 주기로 얕은 잠·깊은 잠·렘수면을 반복해요. 주기 중간에 깨면 아무리 오래 자도 개운하지 않아요. 잠드는 시각에서 90분의 배수(4주기 6시간, 5주기 7시간 30분, 6주기 9시간)로 기상 시간을 잡으면 개운하게 일어날 확률이 높아요. 계산기의 기상 후보는 잠드는 데 걸리는 15분을 반영해 4·5·6주기로 제시해요.</p>
+
+<h2>실전 체크리스트</h2>
+<ul class="check">
+  <li>오늘 취침 시각을 먼저 정하고, 마지막 커피 시각을 거꾸로 계산하기</li>
+  <li>오후 늦게는 카페인 적은 음료(디카페인·허브차)로 바꾸기</li>
+  <li>녹차·초콜릿·콜라도 합계에 넣기</li>
+  <li>저녁 운동 전 부스터·에너지드링크의 카페인 확인</li>
+  <li>잠이 안 오면 다음 날 마지막 커피 시각을 1~2시간 앞당겨 보기</li>
+</ul>
+
+<h2>오후에 마시는 커피 양 줄이기</h2>
+<p>오후 커피를 완전히 끊기 어렵다면 양이라도 줄여 보세요. 같은 커피라도 톨(150mg) 대신 에스프레소 1샷(60~75mg)이나 디카페인(5~15mg)으로 바꾸면 잠들기 전 남는 카페인이 크게 줄어요. 반감기 5시간 기준으로 150mg은 8시간, 75mg은 약 5시간이면 50mg 아래로 떨어져요.</p>
+<h2>수면에 도움이 되는 저녁 루틴</h2>
+<ul class="check">
+  <li>저녁에는 디카페인·허브차로 바꾸기</li>
+  <li>취침 1~2시간 전에는 밝은 화면을 줄이기</li>
+  <li>매일 같은 시각에 자고 일어나기</li>
+  <li>카페인을 줄여도 계속 잠들기 어렵다면 수면 전문의 상담</li>
+</ul>
+<p>낮잠을 잤다면 저녁 잠이 늦어질 수 있어요. 낮잠은 20분 이내, 오후 3시 이전으로 제한하고, 밤에 잠이 안 오는 날은 다음 날 마지막 커피 시간을 한 시간씩 앞당겨 보세요.</p>
+<h2>계산기 활용 방법</h2>
+<p>카페인똑딱 계산기에서 마신 시각·음료 종류·용량을 넣으면 지금 남은 카페인 양과 취침 시각 기준 남는 양을 보여 줘요. 여러 잔을 마셨다면 각각 따로 계산해 합산해 보세요. 계산 결과가 50mg을 넘는다면 다음 날은 한 잔을 줄이거나 더 일찍 마쳐 보세요.</p>
+    <div class="cta">
+      <a class="btn" href="/#calc">잔여 카페인 계산하기 →</a>
+      <a class="btn btn--ghost" href="/">계산기 홈으로</a>
+    </div>
+    <div class="ad-slot" data-slot="guide"></div>
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details open>
+        <summary>밤 11시에 자려면 커피는 몇 시까지 마셔야 하나요?</summary>
+        <div class="faq__a"><p>150mg(아메리카노 톨) 기준으로 <u>오후 3시</u>까지가 50mg 아래로 떨어지는 시간이에요. 200mg이면 오후 1시, 예민한 편이면 더 앞당기세요.</p></div>
+      </details>
+      <details>
+        <summary>마지막 커피 시간은 어떻게 계산하나요?</summary>
+        <div class="faq__a"><p>취침 시각에서 5 × log₂(섭취량 ÷ 50)시간을 빼요. 예: 150mg이면 약 8시간 전, 100mg이면 약 5시간 전입니다.</p></div>
+      </details>
+      <details>
+        <summary>카페인에 예민한 편인데 기준을 바꿔야 하나요?</summary>
+        <div class="faq__a"><p>반감기가 7시간 이상인 경우가 있어요. 50mg 대신 <u>25mg</u> 기준으로 계산하면 150mg 기준 약 13시간 전에 마셔야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>녹차나 초콜릿도 마지막 시간에 포함되나요?</summary>
+        <div class="faq__a"><p>네. 녹차 1잔(20~40mg), 다크초콜릿 30g(20~25mg)도 합계에 들어가요. 오후 늦게 먹는 간식도 함께 계산하세요.</p></div>
+      </details>
+    </div>
+    <p class="guide-disclaimer">카페인똑딱의 가이드는 일반적으로 알려진 기준을 정리한 참고 정보이며, 개인의 상황에 따라 달라질 수 있습니다. 중요한 결정 전에는 반드시 해당 분야 전문가와 상담하세요.</p>
+  </div>
+
+  <div class="related">
+    <div class="section__head">
+      <h2>카페인똑딱 가이드 더 보기</h2>
+      <p>카페인 함량·반감기·숙면 팁을 더 자세히 · 같은 카테고리 가이드 6편</p>
+    </div>
+    <div class="related__grid">
+        <a class="related__item" href="/guides/caffeine-content-table.html"><span class="related__emoji">☕</span><span class="related__txt"><b>아메리카노·콜드브루·에너지드링크 함량표</b><span>커피·차·에너지드링크 카페인</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="/guides/caffeine-half-life.html"><span class="related__emoji">⏳</span><span class="related__txt"><b>카페인 반감기 5시간 원리</b><span>몸속 카페인이 줄어드는 속도</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="/guides/decaf-green-tea-matcha.html"><span class="related__emoji">🍵</span><span class="related__txt"><b>디카페인·녹차·말차 실제 카페인</b><span>카페인 적은 음료 진실</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="/guides/caffeine-overdose.html"><span class="related__emoji">🚨</span><span class="related__txt"><b>카페인 과다 섭취 증상·대처법</b><span>과다 증상과 응급 대처</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="/guides/daily-caffeine-limits.html"><span class="related__emoji">📏</span><span class="related__txt"><b>성인·임산부·청소년 권장량</b><span>대상별 하루 카페인 상한</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="/guides/afternoon-sleepiness-tips.html"><span class="related__emoji">🌤️</span><span class="related__txt"><b>오후 졸음 커피 없이 깨는 법</b><span>식곤증 대처와 낮잠 활용</span></span><span class="related__arrow">→</span></a>
+    </div>
+  </div>
+
+  <div class="related">
+    <div class="section__head">
+      <h2>다른 생활 계산기</h2>
+      <p>같이 쓰면 좋은 무료 계산기 6종</p>
+    </div>
+    <div class="related__grid">
+        <a class="related__item" href="https://skin-cycle-calc.vercel.app/"><span class="related__emoji">💉</span><span class="related__txt"><b>스킨콕</b><span>피부과 시술 리터치 주기</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://pet-care-calc.vercel.app/"><span class="related__emoji">🐾</span><span class="related__txt"><b>멍냥밥상</b><span>사료량·위험음식 계산</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://supplement-timer.vercel.app/"><span class="related__emoji">💊</span><span class="related__txt"><b>알약톡</b><span>상극 조합·복용 시간표</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://rent-converter.vercel.app/"><span class="related__emoji">🏠</span><span class="related__txt"><b>집콕계산</b><span>전환율·보증금 손익분기</span></span><span class="related__arrow">→</span></a>
+        <a class="related__item" href="https://travel-duty-calc.vercel.app/"><span class="related__emoji">✈️</span><span class="related__txt"><b>캐리어쏙</b><span>면세 한도·수하물 규정</span></span><span class="related__arrow">→</span></a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <span class="foot__brand"><img class="brand__logo" src="/favicon.svg" width="31" height="31" alt="" aria-hidden="true">카페인똑딱</span>
+      <nav class="foot__links" aria-label="사이트 정보">
+        <a href="/">홈</a>
+        <a href="/#guides">가이드</a>
+        <a href="/about.html">사이트 소개</a>
+        <a href="/privacy.html">개인정보처리방침</a>
+        <a href="/terms.html">이용약관</a>
+        <a href="mailto:image4362@gmail.com">문의</a>
+      </nav>
+    </div>
+    <div class="foot__note">
+      <p>카페인똑딱의 계산 결과는 일반적으로 알려진 기준을 정리한 <strong>참고용 정보</strong>이며, 전문적인 진단·처방·법률·세무·투자 자문이 아닙니다. 중요한 결정 전에는 반드시 해당 분야 전문가와 상담하세요.</p>
+      <p>© 2026 카페인똑딱. 문의: image4362@gmail.com</p>
+    </div>
+  </div>
+</footer>
+<script src="/ad-config.js"></script>
+</body>
+</html>
